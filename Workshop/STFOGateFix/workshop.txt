@@ -1,0 +1,6 @@
+version=1
+id=3864099073
+title=STFO Gate Fix
+description=Lets the STFO gate control box and remotes open double wire gates.
+tags=Build 42;Multiplayer
+visibility=public
