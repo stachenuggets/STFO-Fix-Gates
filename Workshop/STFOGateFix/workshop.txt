@@ -1,6 +1,13 @@
 version=1
 id=3864099073
-title=STFO Gate Fix
-description=Lets the STFO gate control box and remotes open double wire gates.
+title=STFO Patch - Double Gates & Ammo Fix
+description=Unofficial patch for STFO 3T: Traps, Turrets and Towers. Requires STFO.
+description=
+description=Fixes:
+description=- The gate control box and remotes now open double wire gates.
+description=- Spring guns holding a 12 gauge shotgun accept any 12 gauge shell, including vanilla shells and slugs.
+description=- Turrets accept any round of their gun's calibre, including vanilla and special rounds (for use with Guns of Marz).
+description=
+description=This patch does not include or replace any STFO files. STFO belongs to its original author.
 tags=Build 42;Multiplayer
 visibility=public

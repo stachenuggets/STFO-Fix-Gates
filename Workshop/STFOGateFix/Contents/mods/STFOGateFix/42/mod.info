@@ -1,5 +1,5 @@
-name=STFO Gate Fix
+name=STFO Patch - Double Gates & Ammo Fix
 id=STFOGateFix
-description=Lets the STFO gate control box and remotes open double wire gates.
+description=Lets STFO open double wire gates and use more ammo types in spring guns and turrets.
 require=\STFO
 loadModAfter=\STFO
