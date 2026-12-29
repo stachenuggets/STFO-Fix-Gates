@@ -1,5 +1,5 @@
 name=STFO Patch - Double Gates & Ammo Fix
 id=STFOGateFix
-description=Lets STFO open double wire gates and use more ammo types in spring guns and turrets.
+description=Lets STFO open double wire gates and use more ammo types in spring guns and turrets. Support me: https://ko-fi.com/stachenuggets
 require=\STFO
 loadModAfter=\STFO
